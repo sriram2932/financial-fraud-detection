@@ -1,0 +1,13 @@
+rank,company,sector,m_score,probability,verdict,peer_flags,top_driver,DSRI,GMI,AQI,SGI,DEPI,SGAI,LVGI,TATA
+1,Clementi Consumer Electronics,Consumer electronics retail,-0.5913,0.2772,flagged,5,DSRI,2.1000,0.7097,1.4546,1.4200,1.8569,0.7727,1.2069,0.0859
+2,Apex Marine Services,Marine services,-0.9033,0.1832,flagged,4,DSRI,1.8000,0.7647,1.6667,1.3400,1.6361,0.7857,1.2115,0.0751
+3,Jurong Industrial Holdings,Industrial holdings,-1.0249,0.1527,flagged,4,DSRI,1.7059,0.7750,1.7857,1.2800,1.7999,0.7667,1.2400,0.0649
+4,Serangoon Textiles,Textiles,-1.6060,0.0541,flagged,1,DSRI,1.4286,0.8788,1.4375,1.1800,1.2500,0.9063,1.1702,0.0464
+5,Pioneer Packaging,Packaging,-1.9062,0.0283,watch,0,DSRI,1.2666,0.9375,1.2500,1.1600,1.1766,0.9333,1.1042,0.0257
+6,Northgate Software,Software,-1.9600,0.0250,watch,0,DSRI,1.2500,0.9714,1.0400,1.2200,1.0670,0.9000,1.0667,0.0191
+7,Orchid Pharma Supplies,Pharmaceutical supplies,-2.3412,0.0096,clear,0,SGI,1.0666,0.9882,1.0000,1.1200,1.0004,0.9750,1.0263,-0.0041
+8,Bukit Timah Furniture,Furniture,-2.3746,0.0088,clear,0,DSRI,1.0769,1.0555,1.0000,1.0200,1.0001,1.0278,1.0455,0.0015
+9,Kallang Logistics,Logistics,-2.4007,0.0082,clear,0,SGI,1.0313,1.0000,1.0000,1.0900,0.9757,1.0000,0.9818,-0.0070
+10,Harbourline Foods,Food manufacturing,-2.4270,0.0076,clear,0,SGI,1.0357,1.0159,1.0001,1.0500,0.9998,0.9875,1.0000,-0.0075
+11,Tanjong Retail Group,Retail,-2.4444,0.0073,clear,0,SGI,1.0250,0.9825,1.0000,1.0700,1.0001,1.0000,0.9800,-0.0101
+12,Meridian Components,Electronics components,-2.4933,0.0063,clear,0,SGI,0.9722,1.0145,1.0000,1.0400,1.0001,1.0133,1.0000,-0.0062
